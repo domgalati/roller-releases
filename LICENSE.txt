@@ -1,0 +1,17 @@
+ROLLER: freeware license
+
+Copyright (c) 2026 domgalati. All rights reserved.
+
+You may download, install and use ROLLER free of charge, for personal and commercial purposes, on as many of your
+own computers as you like. Music and other audio you make with ROLLER is yours, with no obligations to the author.
+
+You may not:
+  - sell, rent or sublicense ROLLER, or bundle it with something you sell;
+  - re-host or redistribute the downloads (link to this page instead);
+  - modify, decompile or reverse engineer ROLLER, except where the law allows it regardless of this license.
+
+ROLLER is provided "as is", without warranty of any kind. The author is not liable for any damage or loss arising
+from its use.
+
+VST is a registered trademark of Steinberg Media Technologies GmbH. Audio Unit is a trademark of Apple Inc.
+ROLLER is built with JUCE.
